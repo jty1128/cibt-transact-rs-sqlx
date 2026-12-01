@@ -2,10 +2,7 @@ name: SQLx CLI
 
 on:
   pull_request:
-  push:
-    branches:
-      - main
-      - "*-dev"
+    branches: ["cibt-base-0278afbe132f"]
 
 jobs:
   check:
